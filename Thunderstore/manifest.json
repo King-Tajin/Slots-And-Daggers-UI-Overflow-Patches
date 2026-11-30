@@ -1,0 +1,9 @@
+{
+  "name": "UIOverflowPatches",
+  "version_number": "0.3.0",
+  "website_url": "https://github.com/King-Tajin/Slots-And-Daggers-UI-Overflow-Patches",
+  "description": "Fixes UI backgrounds that stick out past their borders in Slots & Daggers.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2304"
+  ]
+}
