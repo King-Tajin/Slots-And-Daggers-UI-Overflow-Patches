@@ -1,13 +1,13 @@
 # Changelog
 
-## 0.3.0
+## 0.3.2
 
-- Prepared for release.
+- Fixed see-through gaps at some of the corners of the wheel windows.
 
 ## 0.3.1
 
 - Fixed the background of the round bonus display having a see-through gap on the right side of its border.
 
-## 0.3.2
+## 0.3.0
 
-- Fixed see-through gaps at some of the corners of the wheel windows.
+- Prepared for release.
