@@ -8,6 +8,7 @@ A BepInEx 5 plugin for Slots & Daggers that fixes UI backgrounds sticking out pa
 - The platform the Go button sits on no longer has a background sticking out on the sides or corners
 - The enemy health and shield bar background no longer sticks out at the top right corner
 - The round damage bonus display background no longer leaves a see-through gap on the right side of its border
+- The wheel windows no longer have see-through gaps at some of the outside corners
 
 ## Install
 

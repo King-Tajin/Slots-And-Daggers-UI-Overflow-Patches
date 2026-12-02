@@ -5,7 +5,7 @@ using HarmonyLib;
 
 namespace UIOverflowPatches
 {
-    [BepInPlugin("com.king_tajin.uioverflowpatches", "UI Overflow Patches", "0.3.1")]
+    [BepInPlugin("com.king_tajin.uioverflowpatches", "UI Overflow Patches", "0.3.2")]
     [BepInProcess("Slots and Daggers.exe")]
     public class Plugin : BaseUnityPlugin
     {

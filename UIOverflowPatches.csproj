@@ -35,6 +35,12 @@
     </Reference>
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="Directory.Build.props">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
   <Target Name="DeployToGame" AfterTargets="Build" Condition="'$(GameDir)' != '' And Exists('$(GameDir)')">
     <Copy SourceFiles="$(OutDir)$(AssemblyName).dll" DestinationFolder="$(GameDir)\BepInEx\plugins\UIOverflowPatches" SkipUnchangedFiles="true" />
   </Target>
